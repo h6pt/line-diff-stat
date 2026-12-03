@@ -1,0 +1,17 @@
+[package]
+name = "line-diff-stat"
+version = "0.1.0"
+edition = "2021"
+authors = ["Elias Lindqvist"]
+description = "Line diff statistics for two text files"
+license = "MIT"
+
+[lib]
+name = "diffstat"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dstat"
+path = "src/main.rs"
+
+[dependencies]
